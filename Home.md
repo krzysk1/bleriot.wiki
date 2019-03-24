@@ -1,1 +1,0 @@
-![](https://www.aerofly.com/community/gallery/userImages/dd/461-ddf629ca.jpg)
